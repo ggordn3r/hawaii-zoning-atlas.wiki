@@ -17,3 +17,7 @@ https://missingmiddlehousing.com/
 
 
 #### What percentage of land zoned for multi-family housing is vacant?
+
+
+#### Who waters their lawn during droughts?
+https://twitter.com/ai6yrham/status/1537146383475437568?t=ytr3r3MoVWGJXZhpAOPSzg&s=19
