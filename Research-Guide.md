@@ -1,6 +1,6 @@
 This section serves as a reference and guide for volunteers contributing to the Research portion of the Hawaii Zoning Atlas. Right now, the main task is to enter key information from the zoning and land use codes into our datasheet. If you haven't done this before, **attend an HZA meeting or email Trey for guidance (gg3 at vt dot edu) before editing the datasheet**. Otherwise, here are the steps to contribute:
 
-1) Open [How to Make a Zoning Atlas](https://github.com/ggordn3r/hawaii-zoning-atlas/blob/main/documentation/How%20to%20Make%20a%20Zoning%20Atlas.pdf).
+1) Download and open the [How to Make a Zoning Atlas](https://www.zoningatlas.org/how) PDF guide.
 2) Open the [datasheet](https://docs.google.com/spreadsheets/d/1N6utugar3r6v2BfYy5bADGLjK988a3AEHgf62fee2EQ/edit#gid=193541897).
 3) Check the Projects tab of the repository to see open tasks and choose a County and task to work on.
 4) Open that County's zoning code, linked in the "Zoning/Land Use Codes" section below.
